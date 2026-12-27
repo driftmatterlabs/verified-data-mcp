@@ -1,0 +1,10 @@
+Copyright (c) 2026 Drift Matter Labs. All rights reserved.
+
+This repository contains public metadata for the Verified Data MCP server: the
+registry manifest (server.json), the README and this licence. No source code of
+the server is published here.
+
+The metadata files may be read and redistributed unmodified by MCP registries
+and directories for the purpose of listing the server. No other rights are
+granted. The Verified Data service itself is operated by Drift Matter Labs and
+is governed by its published terms.
