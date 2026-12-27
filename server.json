@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.driftmatterlabs/verified-data",
   "title": "Verified Data",
-  "description": "Exact US SEC 10-K and 10-Q numbers and ratios for any US ticker, pulled straight from sec.gov, with a link to the filing behind every figure.",
-  "version": "4.2.11",
-  "websiteUrl": "https://verified-data-site-1040417613689.us-central1.run.app/",
+  "description": "Exact US SEC 10-K and 10-Q figures and ratios for any US ticker, straight from sec.gov.",
+  "version": "4.2.12",
+  "websiteUrl": "https://driftmatters.com/verified-data/",
   "repository": {"url": "https://github.com/driftmatterlabs/verified-data-mcp", "source": "github"},
   "remotes": [{"type": "streamable-http", "url": "https://verified-data-mcp-1040417613689.us-central1.run.app/mcp"}]
 }
